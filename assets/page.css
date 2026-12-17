@@ -43,3 +43,6 @@ footer { background:#24160e; color:#c9b39b; font-size:.88rem; }
 footer .wrap { padding-block:24px; display:flex; flex-wrap:wrap; gap:12px 24px; justify-content:space-between; align-items:center; }
 .footlinks { display:flex; flex-wrap:wrap; gap:6px 18px; } .footlinks a { color:#f1d9c0; text-decoration:none; font-weight:600; } .footlinks a:hover { text-decoration:underline; }
 .ph { background:var(--yellow); color:#24160e; padding:0 4px; border-radius:3px; font-weight:700; }
+.prose figure { margin:24px 0; }
+.prose img { display:block; max-width:100%; height:auto; border-radius:12px; }
+.prose figcaption { font-size:.9rem; color:var(--muted); margin-top:8px; }
